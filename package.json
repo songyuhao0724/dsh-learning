@@ -14,6 +14,7 @@
     "test": "pnpm -r --if-present test",
     "validate:preset": "node scripts/validate-preset.mjs",
     "demo": "node scripts/demo.mjs",
+    "demo:wizard": "node scripts/gen-wizard-demo.mjs",
     "check": "pnpm validate:preset && pnpm build && pnpm typecheck && pnpm test"
   },
   "devDependencies": {

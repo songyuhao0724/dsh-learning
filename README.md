@@ -76,6 +76,8 @@ pnpm build
 
 **3. 不想填的时候有可视化引导。** `study_profile_wizard` 生成单文件 `学习档案/初始化向导.html`：左侧 5 组表单、右侧实时 Markdown/JSON 预览、右上角环形进度（必填完成度）、下方资源体检，填完可下载 json 直接覆盖档案。页面纯静态、离线可开，草稿存 `localStorage`。
 
+**想看长什么样，不用先装**：[`docs/demo/初始化向导-示例.html`](docs/demo/初始化向导-示例.html) 是同一套渲染器生成的示范页，25 个字段填满、完成度 100%，数据全部是示例（张三 / 示例大学）。浏览器直接打开即可离线查看；它由 `pnpm demo:wizard`（`scripts/gen-wizard-demo.mjs`）生成，改了 schema 记得重跑。若在仓库设置里开启 **Pages → Deploy from a branch → `main` / `/docs`**，这个页面会变成可直接访问的在线示范。
+
 回写也是一条硬规则：你说过的长期信息、有节点意义的事（交作业、定方向、考完试）都会当场写回档案，所以越用越准。
 
 ---
@@ -148,6 +150,7 @@ dsh-learning/
 ├── docs/
 │   ├── architecture.md   # 架构、数据流、验收标准
 │   ├── integration.md    # 安装、配置、验证、故障排查
+│   ├── demo/             # 可在线预览的示范页（初始化向导，示例数据）
 │   ├── review-v0.1.0.md     # 发布前的可证伪评审清单（给异构模型用）
 │   ├── review-report-v0.1.0.md  # 评审报告：34 项断言逐条判定 + 1 个真 bug 的复现与修复
 │   └── review-evidence.md   # 演示证据的原样输出（离线 / 联网 / 中文 PDF）

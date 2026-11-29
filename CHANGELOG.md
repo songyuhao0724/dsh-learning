@@ -3,6 +3,18 @@
 本项目的所有重要变更都记录在这里。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [0.3.1] - 2026-11-29
+
+把「初始化引导长什么样」变成可以直接点开的东西，同时把仓库里残留的个人信息清干净。
+
+### 新增
+
+- **`docs/demo/初始化向导-示例.html`**：用 `renderWizardHtml()` 本身渲染出的示范页（25 字段 / 5 组、完成度 100%、资源体检齐全），单文件、离线可开、无外链；顶部有一条横幅说明是示例数据。配套 `docs/demo/README.md` 与生成脚本 `scripts/gen-wizard-demo.mjs`（`pnpm demo:wizard`），schema 变了重跑一次即可。README 的「可视化引导」一节与目录结构已加链接。
+
+### 变更
+
+- `docs/review-evidence.md`、`docs/review-v0.1.0.md` 里 4 处本机绝对路径改为 `<repo>` 占位；仓库内不再出现开发机的用户目录。
+
 ## [0.3.0] - 2026-11-18
 
 知航开始自己盯外国信源：内置 27 个免费 RSS/Atom 源 + 可写的「资讯方向」口径 + 5 个新工具；有 AIHOT 实例就读它的精选，没有也能独立跑。新增字段让初始化多问一句「要不要开资讯雷达」。
