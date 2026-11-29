@@ -17,7 +17,7 @@ pnpm build
 node scripts/gen-wizard-demo.mjs
 ```
 
-脚本在 `scripts/gen-wizard-demo.mjs`，示例数据写在脚本里。提交前建议顺手核一遍：`git grep -n -E '张小明|example|Users\\' docs/demo` 应该没有任何命中 —— 示范页里不该出现真实姓名、真实学校、本机路径。
+脚本在 `scripts/gen-wizard-demo.mjs`，示例数据写在脚本里。提交前建议顺手核一遍：`git grep -nE 'Users\\\\|真实姓名|学校邮箱域名' docs/demo` 应该没有任何命中 —— 示范页里不该出现真实姓名、真实学校、本机路径。
 
 ## 为什么要有它
 
