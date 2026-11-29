@@ -26,7 +26,7 @@ export const FIELDS: readonly FieldSpec[] = [
     group: 'identity',
     kind: 'text',
     required: true,
-    placeholder: '张小明',
+    placeholder: '张三',
     help: '只要一个称呼也行。',
   },
   {
@@ -59,7 +59,7 @@ export const FIELDS: readonly FieldSpec[] = [
     group: 'identity',
     kind: 'text',
     required: true,
-    placeholder: '2026 级（四年制）',
+    placeholder: '2023 级（四年制）',
     help: '「大二」这种也够用，但写上年份能算出还剩几个学期。',
   },
   {
